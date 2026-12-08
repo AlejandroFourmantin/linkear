@@ -548,8 +548,8 @@ body {
 }
 
 /* Línea con gradiente que une los pasos (solo en pantallas grandes) */
-@media (min-width: 992px) {
-    .process-section .col-lg-3:not(:last-child) .process-step::after {
+@media (min-width: 1200px) {
+    .process-section .col-xl:not(:last-child) .process-step::after {
         content: "";
         position: absolute;
         top: 46px;
@@ -977,7 +977,7 @@ body {
 
 .faq-accordion .accordion-body {
     line-height: 1.7;
-    padding: 0 1.4rem 1.25rem;
+    padding: 0.9rem 1.4rem 1.25rem;
 }
 
 /* ==========================================================
@@ -988,4 +988,27 @@ body {
     border: 1px solid rgba(56, 182, 255, 0.25);
     border-radius: 24px;
     padding: 3.5rem 1.5rem;
+}
+
+/* ==========================================================
+   FRANJA DE GARANTÍA (debajo de "Cómo trabajamos")
+   ========================================================== */
+.garantia-strip {
+    background: linear-gradient(135deg, rgba(56, 182, 255, 0.12) 0%, rgba(142, 224, 255, 0.04) 100%);
+    border: 1px solid rgba(56, 182, 255, 0.25);
+    border-radius: 16px;
+    padding: 1.1rem 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-align: center;
+}
+
+.garantia-sep {
+    color: #38b6ff;
 }
