@@ -1012,3 +1012,16 @@ body {
 .garantia-sep {
     color: #38b6ff;
 }
+
+/* En tablets y notebooks chicas los 3 valores (Cercanía, Agilidad, Compromiso)
+   quedan angostos: ícono arriba y palabra abajo para que siempre entren */
+@media (min-width: 576px) and (max-width: 1399.98px) {
+    .about-value {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 0.35rem;
+        padding: 0.85rem 0.5rem;
+        height: 100%;
+    }
+}
